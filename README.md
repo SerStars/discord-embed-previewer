@@ -22,14 +22,14 @@ This should make checking what it roughly looks like on Discord a trivial proces
 <br>
 While the extension is (still!) good for web developers, it's outdated and is missing Discord's new components and some minor additions.
 <br><br>
-Which is why I've forked his project and modified it to support Discord's new components (more info below) and made the development of this extension easier!
+Which is why I've forked their project and modified it to support Discord's new components (more info below) and made the development of this extension easier!
 
 ## Component Embeds
 Discord's [Component Embeds](https://docs.discord.com/developers/link-previews/component-embeds) are supported! If a page supports one, either with `<script id="discord:component-embed">` or as a linked JSON with `<link rel="discord:component-embed">`, the extension renders it instead of the Open Graph preview.
 
-The payload is checked against Discord's documented rules (size limit, component types, link-only buttons, media limits, etc). If it breaks any of them, the extension lists the problems and shows the Open Graoh preview that Discord would fall back to.
+The payload is checked against Discord's documented rules (size limit, component types, link-only buttons, media limits, etc). If it breaks any of them, the extension lists the problems and shows the Open Graph preview that Discord would fall back to.
 
-When a page has a Component Embed, a switch above the prevuew appears and you can switch between Component Embed and the standard (Open Graph) embed.
+When a page has a Component Embed, a switch above the preview appears and you can switch between Component Embed and the standard (Open Graph) embed.
 
 ## Known issues
 
