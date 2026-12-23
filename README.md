@@ -4,8 +4,9 @@ An open-source extension for previewing what your site's embed would look like w
 Fork of [JohnyTheCarrot's Discord-Embed-Previewer](https://github.com/JohnyTheCarrot/discord-embed-previewer)
 
 This fork/version of the original extension is NOT live on the Chrome Web Store or FireFox.
+Either follow the steps below to build your own or download the .zip in the [releases](https://github.com/SerStars/discord-embed-previewer/releases) tab.
 
-![](https://github.com/SerStars/discord-embed-previewer/blob/main/readme-examples/example1.gif?raw=true)
+![](https://github.com/SerStars/discord-embed-previewer/blob/main/readme-example/example1.gif?raw=true)
 
 ## The problem & solution
 <details>
