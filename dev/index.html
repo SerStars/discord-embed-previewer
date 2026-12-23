@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dev preview: inline component embed</title>
+
+    <meta property="og:title" content="Fallback title" />
+    <meta
+      property="og:description"
+      content="Shown only if the component embed fails."
+    />
+    <meta property="og:type" content="article" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script
+      id="discord:component-embed"
+      type="application/vnd.discord.component-embed+json"
+    >
+      {
+        "component": {
+          "type": 17,
+          "accent_color": 5793266,
+          "components": [
+            {
+              "type": 9,
+              "components": [
+                {
+                  "type": 10,
+                  "content": "## [**Release notes: v2.0**](https://example.com/posts/v2)\nComponent embeds, a new gallery and *lots* of fixes."
+                },
+                {
+                  "type": 10,
+                  "content": "-# Posted <t:1766400000:R> by <@123>"
+                }
+              ],
+              "accessory": {
+                "type": 2,
+                "style": 5,
+                "url": "https://example.com/posts/v2",
+                "label": "Open"
+              }
+            },
+            {
+              "type": 12,
+              "items": [
+                {
+                  "media": {
+                    "url": "https://picsum.photos/seed/discord-a/800/600.jpg"
+                  },
+                  "description": "A photo"
+                },
+                {
+                  "media": {
+                    "url": "https://picsum.photos/seed/discord-b/600/600.jpg"
+                  }
+                },
+                {
+                  "media": {
+                    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                  }
+                }
+              ]
+            },
+            {
+              "type": 10,
+              "content": "> Quotes, `inline code`, ||spoilers||, __underline__ and ~~strikethrough~~\n- lists\n- work too"
+            },
+            { "type": 14, "spacing": 1 },
+            {
+              "type": 1,
+              "components": [
+                {
+                  "type": 2,
+                  "style": 5,
+                  "url": "https://example.com/docs",
+                  "label": "Docs",
+                  "emoji": { "name": "📖" }
+                },
+                {
+                  "type": 2,
+                  "style": 5,
+                  "url": "https://example.com/changelog",
+                  "label": "Changelog"
+                },
+                {
+                  "type": 2,
+                  "style": 5,
+                  "url": "https://example.com/old",
+                  "label": "Archived",
+                  "disabled": true
+                }
+              ]
+            },
+            { "type": 14, "spacing": 2, "divider": false },
+            {
+              "type": 9,
+              "components": [
+                {
+                  "type": 10,
+                  "content": "### Who could this be?\nClick the thumbnail to find out."
+                }
+              ],
+              "accessory": {
+                "type": 11,
+                "media": {
+                  "url": "https://picsum.photos/seed/discord-c/200/200.jpg"
+                },
+                "spoiler": true
+              }
+            }
+          ]
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="/build/bundle.css" />
+    <script defer src="/build/bundle.js"></script>
+    <link rel="stylesheet" href="/dev.css" />
+  </head>
+
+  <body>
+    <nav class="dev-nav">
+      <strong>Dev fixtures:</strong>
+      <a href="/index.html">Inline</a>
+      <a href="/linked.html">Linked JSON</a>
+      <a href="/invalid.html">Invalid</a>
+      <a href="/og-only.html">Open Graph only</a>
+    </nav>
+  </body>
+</html>

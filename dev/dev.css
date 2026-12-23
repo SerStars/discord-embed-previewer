@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-main, #36393f);
+}
+
+.dev-nav {
+  display: flex;
+  gap: 16px;
+  padding: 8px 16px;
+  font: 13px sans-serif;
+  background: #1e1f22;
+  color: #dbdee1;
+}
+
+.dev-nav a {
+  color: #00a8fc;
+}

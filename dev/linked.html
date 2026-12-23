@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dev preview: linked component embed</title>
+
+    <meta property="og:title" content="Fallback title" />
+    <meta
+      property="og:description"
+      content="Shown only if the component embed fails."
+    />
+
+    <link
+      rel="discord:component-embed"
+      type="application/json"
+      href="http://localhost:8080/component-embed.json"
+    />
+
+    <link rel="stylesheet" href="/build/bundle.css" />
+    <script defer src="/build/bundle.js"></script>
+    <link rel="stylesheet" href="/dev.css" />
+  </head>
+
+  <body>
+    <nav class="dev-nav">
+      <strong>Dev fixtures:</strong>
+      <a href="/index.html">Inline</a>
+      <a href="/linked.html">Linked JSON</a>
+      <a href="/invalid.html">Invalid</a>
+      <a href="/og-only.html">Open Graph only</a>
+    </nav>
+  </body>
+</html>

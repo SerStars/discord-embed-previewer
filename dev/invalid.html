@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dev preview: invalid component embed</title>
+
+    <meta property="og:title" content="The Open Graph fallback" />
+    <meta
+      property="og:description"
+      content="Discord shows this when the component embed is rejected."
+    />
+    <meta name="theme-color" content="#ED4245" />
+
+    <!-- Breaks several rules: a non-link button with a custom_id, a nested
+         Container and a relative media URL. -->
+    <script id="discord:component-embed" type="application/json">
+      {
+        "component": {
+          "type": 17,
+          "components": [
+            {
+              "type": 9,
+              "components": [
+                {
+                  "type": 10,
+                  "content": "**Interactive buttons aren't allowed**"
+                }
+              ],
+              "accessory": {
+                "type": 2,
+                "style": 1,
+                "custom_id": "click",
+                "label": "Click me"
+              }
+            },
+            { "type": 17, "components": [{ "type": 10, "content": "Nested" }] },
+            { "type": 12, "items": [{ "media": { "url": "/relative.png" } }] }
+          ]
+        }
+      }
+    </script>
+
+    <link rel="stylesheet" href="/build/bundle.css" />
+    <script defer src="/build/bundle.js"></script>
+    <link rel="stylesheet" href="/dev.css" />
+  </head>
+
+  <body>
+    <nav class="dev-nav">
+      <strong>Dev fixtures:</strong>
+      <a href="/index.html">Inline</a>
+      <a href="/linked.html">Linked JSON</a>
+      <a href="/invalid.html">Invalid</a>
+      <a href="/og-only.html">Open Graph only</a>
+    </nav>
+  </body>
+</html>

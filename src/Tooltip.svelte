@@ -1,28 +1,27 @@
 <script>
   import { scale } from "svelte/transition";
 
-  let isHovered = false;
+  // `children` is what the tooltip points at
+  // `content` is shown on hover
+  let { children, content } = $props();
 
-  function mouseOver() {
-    isHovered = true;
-  }
-
-  function mouseLeave() {
-    isHovered = false;
-  }
+  let isHovered = $state(false);
 </script>
 
 <span
   class="tooltip-parent"
-  on:mouseover={mouseOver}
-  on:mouseleave={mouseLeave}
+  role="presentation"
+  onmouseover={() => (isHovered = true)}
+  onfocusin={() => (isHovered = true)}
+  onmouseleave={() => (isHovered = false)}
+  onfocusout={() => (isHovered = false)}
 >
   {#if isHovered}
     <span class="tooltip" transition:scale={{ start: 0.95, duration: 150 }}>
-      <slot name="tooltip-content" />
+      {@render content?.()}
     </span>
   {/if}
-  <slot />
+  {@render children?.()}
 </span>
 
 <style>
